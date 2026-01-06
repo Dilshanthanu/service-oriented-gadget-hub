@@ -3,3 +3,5 @@
 ################################################################################
 
 /Backend/samplekala/samplekala/samplekala.csproj
+config.bat
+node_modules
